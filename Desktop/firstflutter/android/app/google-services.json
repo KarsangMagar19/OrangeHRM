@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "85247485419",
+    "project_id": "firstflutter-e7c16",
+    "storage_bucket": "firstflutter-e7c16.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85247485419:android:eb042ca8eae93a208565ae",
+        "android_client_info": {
+          "package_name": "com.example.firstflutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3tissyHLzyvs7bLtlDyMHBP5SKLktZPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
